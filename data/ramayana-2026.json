@@ -12,9 +12,9 @@
   "shortDescription": "An epic cinematic retelling of the legendary Indian story.",
   "story": "Set in an ancient world of kingdoms, devotion and extraordinary battles, Ramayana follows Rama's journey and the events that lead to his confrontation with Ravana.",
   "images": {
-    "cover": "/img/ramayana-2026/ramayana_img_amb.jpg",
-    "poster": "/img/ramayana-2026/ramayana_main_poster.jpg",
-    "ambient": "/img/ramayana-2026/ramayana_img_amb.jpg"
+    "cover": "/stream/img/ramayana-2026/ramayana_img_amb.jpg",
+    "poster": "/stream/img/ramayana-2026/ramayana_main_poster.jpg",
+    "ambient": "/stream/img/ramayana-2026/ramayana_img_amb.jpg"
   },
   "sources": [
     {
