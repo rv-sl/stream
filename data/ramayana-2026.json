@@ -12,32 +12,18 @@
   "shortDescription": "An epic cinematic retelling of the legendary Indian story.",
   "story": "Set in an ancient world of kingdoms, devotion and extraordinary battles, Ramayana follows Rama's journey and the events that lead to his confrontation with Ravana.",
   "images": {
-    "cover": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=85",
-    "poster": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85",
-    "ambient": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=85"
+    "cover": "/img/ramayana-2026/ramayana_img_amb.jpg",
+    "poster": "/img/ramayana-2026/ramayana_main_poster.jpg",
+    "ambient": "/img/ramayana-2026/ramayana_img_amb.jpg"
   },
   "sources": [
     {
       "name": "Player 1",
       "label": "PLAYER 1",
       "type": "iframe",
-      "url": "https://www.youtube-nocookie.com/embed/VIDEO_ID_1",
+      "url": "https://player.abyssplayer.com/x3AIIJ93b",
       "quality": "AUTO"
-    },
-    /*{
-      "name": "Player 2",
-      "label": "PLAYER 2",
-      "type": "iframe",
-      "url": "https://www.youtube-nocookie.com/embed/VIDEO_ID_2",
-      "quality": "AUTO"
-    },
-    {
-      "name": "Backup Player",
-      "label": "BACKUP",
-      "type": "iframe",
-      "url": "https://www.youtube-nocookie.com/embed/VIDEO_ID_3",
-      "quality": "AUTO"
-    }*/
+    }
   ],
   "details": {
     "Director": "Nitesh Tiwari",
